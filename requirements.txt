@@ -1,0 +1,9 @@
+crewai
+langchain-groq
+langchain
+tiktoken
+streamlit
+pandas
+scikit-learn
+python-dotenv
+nltk

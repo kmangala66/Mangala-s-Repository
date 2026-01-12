@@ -1,0 +1,6 @@
+expected_category,predicted_category,count
+Bug,Bug,3
+Complaint,Bug,1
+Feature Request,Feature Request,2
+Praise,Praise,2
+Spam,Spam,2

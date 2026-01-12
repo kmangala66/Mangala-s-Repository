@@ -1,0 +1,11 @@
+source_id,source_type,category,priority,technical_details,suggested_title
+R001,app_review,Bug,Critical,"Crash on app launch after update","Crash on app launch after update"
+R002,app_review,Feature Request,Medium,"User requests dark mode","Add dark mode feature"
+R003,app_review,Praise,Low,"Positive feedback","Positive user feedback"
+R004,app_review,Complaint,Medium,"Performance issues and freezing","App performance degradation"
+R005,app_review,Spam,Low,"Promotional spam content","Spam review detected"
+E001,support_email,Bug,High,"Crash on login, iPhone 13, iOS 17","App crashes on login (iOS)"
+E002,support_email,Feature Request,Low,"Dark mode request","Dark mode feature request"
+E003,support_email,Bug,High,"Sync failure on Android 14, Pixel 7","Data sync failure across devices"
+E004,support_email,Praise,Low,"User satisfaction message","Positive support feedback"
+E005,support_email,Spam,Low,"Promotional email","Spam email detected"

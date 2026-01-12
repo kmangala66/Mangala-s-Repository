@@ -1,0 +1,7 @@
+ticket_id,source_id,category,confidence,title,priority,status,review_notes
+TICKET-R001,R001,Bug,0.95,[BUG] Unknown issue - Critical,Critical,Approved,Ticket passed quality checks
+TICKET-R002,R002,Feature Request,0.9,[FEATURE] Dark Mode,Low,Approved,Ticket passed quality checks
+TICKET-R004,R004,Bug,0.9,[BUG] Unknown issue - Medium,Medium,Approved,Ticket passed quality checks
+TICKET-E001,E001,Bug,0.95,[BUG] iOS issue - Critical,Critical,Approved,Ticket passed quality checks
+TICKET-E002,E002,Feature Request,0.9,[FEATURE] Dark Mode,Low,Approved,Ticket passed quality checks
+TICKET-E003,E003,Bug,0.9,[BUG] Android issue - Medium,Medium,Approved,Ticket passed quality checks

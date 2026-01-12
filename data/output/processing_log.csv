@@ -1,0 +1,9 @@
+source_id,category,confidence,ticket_status,review_notes
+
+R001,Bug,0.95,Approved,Ticket passed quality checks
+R002,Feature Request,0.9,Approved,Ticket passed quality checks
+R004,Bug,0.9,Approved,Ticket passed quality checks
+E001,Bug,0.95,Approved,Ticket passed quality checks
+E002,Feature Request,0.9,Approved,Ticket passed quality checks
+E003,Bug,0.9,Approved,Ticket passed quality checks
+E999,Invalid,0.0,Rejected,Missing or insufficient feedback text

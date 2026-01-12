@@ -1,0 +1,1108 @@
+2026-01-09 18:06:11,255 - CSVReaderAgent - ERROR - Failed to read app store reviews: [Errno 2] No such file or directory: 'data/input/app_store_reviews.csv'
+2026-01-09 18:07:07,676 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 18:07:07,677 - CSVReaderAgent - ERROR - Failed to read support emails: [Errno 2] No such file or directory: 'data/input/support_emails.csv'
+2026-01-09 18:08:08,480 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 18:08:08,482 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-09 18:08:08,497 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-09 21:34:55,795 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 21:34:55,797 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-09 21:34:55,804 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-09 21:52:04,387 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 21:52:04,388 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-09 21:52:04,389 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-09 22:00:49,065 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 22:00:49,065 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-09 22:00:49,065 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-09 22:02:25,644 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 22:02:25,645 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-09 22:02:25,645 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-09 22:02:25,883 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:25,883 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:25,956 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:25,956 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:26,100 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:26,100 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:26,229 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:26,229 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:26,321 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:26,321 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:26,371 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:26,371 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:26,487 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:26,487 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:26,595 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:26,596 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:26,696 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:26,696 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:02:26,796 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:02:26,796 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:45,604 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 22:17:45,605 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-09 22:17:45,606 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-09 22:17:45,900 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:45,900 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:46,515 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:46,515 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:46,606 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:46,606 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:46,724 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:46,724 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:46,823 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:46,823 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:46,924 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:46,924 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:46,980 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:46,981 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:47,037 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:47,037 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:47,133 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:47,134 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:17:47,228 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-01-09 22:17:47,228 - FeedbackClassifierAgent - ERROR - Classification failed: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-01-09 22:28:41,278 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 22:28:41,278 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-09 22:28:41,278 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-09 22:28:41,687 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:41,690 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:42,301 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:42,301 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:42,426 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:42,426 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:42,609 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:42,610 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:42,722 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:42,722 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:42,913 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:42,913 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:43,121 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:43,136 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:43,314 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:43,314 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:43,456 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:43,492 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:28:43,634 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:28:43,634 - FeedbackClassifierAgent - ERROR - Classification failed: 'AIMessage' object has no attribute 'splitlines'
+2026-01-09 22:43:51,615 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-09 22:43:51,616 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-09 22:43:51,617 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-09 22:43:52,073 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:52,073 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-09 22:43:52,280 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:52,288 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-09 22:43:52,505 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:52,510 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-09 22:43:52,754 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:52,754 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-09 22:43:53,361 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:53,372 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-09 22:43:53,577 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:53,577 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-09 22:43:53,775 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:53,775 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-09 22:43:53,989 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:53,996 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-09 22:43:54,610 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:54,610 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-09 22:43:55,003 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-09 22:43:55,003 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:03:05,916 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 10:03:05,923 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 10:03:05,934 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 10:03:06,566 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:06,625 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:03:06,777 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:06,783 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:03:06,972 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:06,975 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:03:07,281 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:07,284 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 10:03:07,583 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:07,587 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:03:07,793 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:07,795 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 10:03:07,996 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:07,997 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:03:08,195 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:08,195 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:03:08,404 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:08,404 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:03:08,610 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:03:08,610 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:12:40,254 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 10:12:40,254 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 10:12:40,257 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 10:12:40,729 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:40,746 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:12:40,929 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:40,935 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:12:41,144 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:41,144 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:12:41,334 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:41,342 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 10:12:41,545 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:41,548 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:12:41,747 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:41,753 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 10:12:41,949 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:41,952 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:12:42,141 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:42,143 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:12:42,276 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:42,279 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:12:42,454 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:12:42,456 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:25:39,632 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 10:25:39,636 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 10:25:39,636 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 10:25:40,132 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:40,164 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:25:40,410 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:40,412 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:25:40,610 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:40,610 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:25:40,845 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:40,845 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 10:25:41,024 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:41,024 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:25:41,230 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:41,233 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 10:25:41,430 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:41,430 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:25:41,638 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:41,640 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:25:41,842 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:41,846 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:25:42,046 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:25:42,050 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:35:54,407 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 10:35:54,409 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 10:35:54,409 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 10:35:55,125 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:55,163 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:35:55,431 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:55,432 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:35:55,635 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:55,635 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:35:56,148 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:56,151 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 10:35:56,454 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:56,457 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:35:56,661 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:56,661 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 10:35:56,971 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:56,972 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:35:57,171 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:57,171 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:35:57,376 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:57,376 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:35:57,685 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:35:57,685 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:39:00,076 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 10:39:00,080 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 10:39:00,080 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 10:39:00,580 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:00,610 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:39:00,789 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:00,790 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:39:00,990 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:00,990 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:39:01,165 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:01,172 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 10:39:01,342 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:01,342 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 10:39:01,530 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:01,530 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 10:39:01,725 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:01,730 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 10:39:01,915 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:01,915 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 10:39:02,101 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:02,101 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 10:39:02,275 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 10:39:02,280 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:04:22,990 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:04:22,990 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 11:04:22,990 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 11:04:23,461 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:04:23,492 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:08:19,264 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:08:19,264 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 11:08:19,264 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 11:08:19,805 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:19,836 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:08:19,995 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:20,011 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:08:20,211 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:20,211 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:08:20,430 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:20,430 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:08:20,727 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:20,729 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:08:20,932 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:20,940 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 11:08:21,137 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:21,137 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:08:21,331 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:21,343 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:08:21,546 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:21,549 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:08:21,743 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:08:21,743 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:21:46,472 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:21:46,474 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 11:21:46,482 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 11:21:47,096 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:47,134 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:21:47,288 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:47,304 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:21:47,502 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:47,509 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:21:47,709 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:47,712 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:21:47,902 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:47,902 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:21:48,061 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:48,061 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 11:21:48,220 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:48,220 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:21:48,343 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:48,343 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:21:48,645 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:48,645 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:21:48,939 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:21:48,942 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:27:33,934 - CSVReaderAgent - INFO - Loaded 6 app store reviews
+2026-01-10 11:27:33,934 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 11:27:33,934 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 11:27:34,223 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:27:34,255 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:27:34,547 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:27:34,549 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:27:34,706 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:27:34,706 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:27:34,874 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:27:34,874 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:27:35,055 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:27:35,056 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:27:35,240 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:27:35,248 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.8)
+2026-01-10 11:29:46,212 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:29:46,214 - CSVReaderAgent - INFO - Loaded 5 support emails
+2026-01-10 11:29:46,216 - CSVReaderAgent - INFO - Unified feedback count: 10
+2026-01-10 11:29:46,737 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:46,753 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:29:46,946 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:46,946 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:29:47,146 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:47,146 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:29:47,378 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:47,378 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:29:47,562 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:47,562 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:29:47,755 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:47,755 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 11:29:48,177 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:48,179 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:29:48,395 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:48,395 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:29:48,571 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:48,587 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:29:48,999 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:29:49,004 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:37:45,604 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:37:45,606 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 11:37:45,606 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 11:37:45,832 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:45,842 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:37:45,959 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:45,959 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:37:46,087 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:46,087 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:37:46,235 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:46,235 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:37:46,393 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:46,393 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:37:46,652 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:46,652 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 11:37:46,793 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:46,793 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:37:46,951 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:46,951 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:37:47,073 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:47,073 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:37:47,240 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:47,240 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:37:47,378 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:37:47,378 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.8)
+2026-01-10 11:46:32,519 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:46:32,519 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 11:46:32,519 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 11:46:32,834 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:32,838 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:46:32,977 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:32,977 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:46:33,125 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:33,141 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:46:33,361 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:33,361 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:46:33,549 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:33,549 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:46:33,680 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:33,680 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 11:46:33,819 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:33,819 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:46:33,967 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:33,967 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:46:34,139 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:34,141 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:46:34,261 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:34,261 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:46:34,400 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:46:34,400 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.8)
+2026-01-10 11:49:04,019 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:49:04,026 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 11:49:04,026 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 11:49:04,323 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:04,336 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:49:04,483 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:04,483 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:49:04,659 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:04,659 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:49:04,793 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:04,793 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:49:05,009 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:05,009 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:49:05,145 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:05,145 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 11:49:05,307 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:05,307 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:49:05,514 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:05,514 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:49:05,717 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:05,719 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:49:05,919 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:05,919 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:49:06,129 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:49:06,131 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.8)
+2026-01-10 11:50:14,182 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:50:14,183 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 11:50:14,184 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 11:50:14,532 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:14,538 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:50:14,689 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:14,689 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:50:14,829 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:14,831 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:50:14,959 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:14,960 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:50:15,177 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:15,179 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:50:15,309 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:15,311 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 11:50:15,451 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:15,451 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:50:15,605 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:15,605 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:50:15,732 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:15,732 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:50:15,885 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:15,885 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:50:16,028 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:50:16,029 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.8)
+2026-01-10 11:56:58,963 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:56:58,965 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 11:56:58,965 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 11:56:59,328 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:56:59,330 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:56:59,489 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:56:59,491 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:56:59,834 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:56:59,834 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:57:00,053 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:57:00,053 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 11:57:00,180 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:57:00,184 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:57:00,349 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:57:00,349 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 11:57:00,478 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:57:00,478 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 11:57:00,679 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:57:00,679 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 11:57:00,823 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:57:00,823 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 11:57:00,958 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 11:57:00,958 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 11:59:59,803 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 11:59:59,803 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 11:59:59,803 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 12:00:00,158 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:00,174 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:00:00,368 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:00,369 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:00:00,519 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:00,519 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:00:00,670 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:00,676 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 12:00:00,985 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:00,985 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:00:01,178 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:01,179 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 12:00:01,304 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:01,304 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:00:01,438 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:01,438 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:00:01,565 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:01,565 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:00:01,773 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:00:01,773 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:11:38,616 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 12:11:38,619 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 12:11:38,619 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 12:11:38,848 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:38,859 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:11:38,999 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:39,003 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:11:39,122 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:39,122 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:11:39,256 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:39,256 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:11:39,401 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:39,403 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:11:39,532 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:39,532 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:11:39,672 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:39,681 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 12:11:39,814 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:39,814 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 12:11:39,939 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:39,939 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:11:40,056 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:40,056 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:11:40,178 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:40,178 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 12:11:40,311 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:40,311 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 12:11:40,511 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:40,511 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:11:40,646 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:40,646 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:11:40,792 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:40,794 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:11:40,931 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:40,935 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:11:41,057 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:41,057 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:11:41,182 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:41,182 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:11:41,342 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:41,353 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:11:41,498 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:11:41,498 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:13:50,825 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 12:13:50,827 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 12:13:50,827 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 12:13:51,146 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:51,157 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:13:51,296 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:51,296 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:13:51,454 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:51,454 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:13:51,654 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:51,654 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:13:51,787 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:51,787 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:13:51,970 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:51,970 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:13:52,171 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:52,171 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 12:13:52,303 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:52,303 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 12:13:52,478 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:52,478 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:13:52,683 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:52,683 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:13:52,864 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:52,864 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 12:13:52,977 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:52,977 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 12:13:53,120 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:53,121 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:13:53,241 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:53,243 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:13:53,369 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:53,369 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:13:53,503 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:53,503 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:13:53,621 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:53,630 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:13:53,791 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:53,803 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:13:53,955 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:53,956 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:13:54,093 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:13:54,094 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:15:32,742 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 12:15:32,742 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 12:15:32,744 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 12:15:33,002 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:33,018 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:15:33,142 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:33,142 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:15:33,288 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:33,288 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:15:33,420 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:33,420 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:15:33,561 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:33,561 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:15:33,687 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:33,687 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:15:33,821 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:33,821 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 12:15:33,954 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:33,954 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 12:15:34,118 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:34,118 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:15:34,287 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:34,287 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:15:34,489 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:34,489 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 12:15:34,666 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:34,666 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 12:15:34,802 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:34,802 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:15:34,945 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:34,945 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 12:15:35,093 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:35,093 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:15:35,375 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:35,375 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 12:15:35,506 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:35,507 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:15:35,650 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:35,652 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 12:15:35,780 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:35,780 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 12:15:35,900 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 12:15:35,900 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:15:07,307 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 13:15:07,309 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 13:15:07,309 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 13:15:07,774 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:07,794 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:15:07,963 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:07,963 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:15:08,154 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:08,167 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:15:08,362 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:08,370 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:15:08,523 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:08,523 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:15:08,717 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:08,719 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:15:08,847 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:08,860 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 13:15:08,987 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:08,987 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 13:15:09,116 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:09,116 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:15:09,280 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:09,282 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:15:09,410 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:09,410 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:15:09,537 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:09,541 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:15:09,725 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:09,725 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:15:09,851 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:09,860 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:15:09,994 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:09,999 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 13:15:10,137 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:10,137 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 13:15:10,286 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:10,286 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:15:10,493 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:10,502 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:15:10,618 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:10,630 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:15:10,761 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:15:10,761 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:22:14,575 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 13:22:14,575 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 13:22:14,575 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 13:22:14,813 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:14,821 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:22:14,948 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:14,953 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:22:15,125 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:15,140 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:22:15,274 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:15,274 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:22:15,482 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:15,482 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:22:15,627 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:15,627 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:22:15,757 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:15,757 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 13:22:15,891 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:15,892 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 13:22:16,013 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:16,013 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:22:16,142 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:16,142 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:22:16,282 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:16,282 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:22:16,398 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:16,398 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:22:16,558 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:16,558 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:22:16,687 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:16,687 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:22:16,814 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:16,814 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 13:22:16,988 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:16,988 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 13:22:17,104 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:17,104 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:22:17,240 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:17,240 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:22:17,383 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:17,383 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:22:17,510 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:22:17,515 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:36:32,483 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 13:36:32,485 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 13:36:32,485 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 13:36:32,734 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:32,734 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:36:32,878 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:32,878 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:36:33,015 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:33,017 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:36:33,143 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:33,143 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 13:36:33,272 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:33,272 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:36:33,416 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:33,416 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:36:33,549 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:33,549 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:36:33,678 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:33,685 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 13:36:33,813 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:33,813 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:36:33,958 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:36:33,958 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:56:47,091 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 13:56:47,091 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 13:56:47,099 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 13:56:47,594 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:47,610 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:56:47,839 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:47,847 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:56:48,106 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:48,118 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:56:48,322 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:48,324 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 13:56:48,555 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:48,555 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:56:48,761 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:48,761 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:56:48,967 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:48,967 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:56:49,108 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:49,110 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 13:56:49,225 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:49,238 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:56:49,367 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:56:49,367 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:58:43,560 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 13:58:43,560 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 13:58:43,560 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 13:58:43,935 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:43,943 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:58:44,144 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:44,146 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:58:44,338 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:44,338 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:58:44,465 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:44,465 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 13:58:44,657 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:44,659 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 13:58:44,851 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:44,864 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 13:58:44,993 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:44,993 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 13:58:45,169 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:45,173 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 13:58:45,297 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:45,311 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 13:58:45,474 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 13:58:45,474 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 14:09:05,451 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 14:09:05,451 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 14:09:05,451 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 14:09:05,717 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:05,717 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 14:09:05,851 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:05,851 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 14:09:05,984 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:05,984 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 14:09:06,136 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:06,136 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 14:09:06,280 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:06,282 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 14:09:06,400 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:06,416 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 14:09:06,532 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:06,541 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 14:09:06,673 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:06,674 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 14:09:06,795 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:06,795 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 14:09:06,917 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:09:06,917 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 14:10:17,371 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 14:10:17,371 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 14:10:17,371 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 14:10:17,797 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:17,826 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 14:10:18,029 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:18,031 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 14:10:18,166 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:18,167 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 14:10:18,296 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:18,296 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 14:10:18,440 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:18,440 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 14:10:18,568 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:18,568 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 14:10:18,737 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:18,737 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 14:10:18,951 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:18,951 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 14:10:19,077 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:19,077 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 14:10:19,211 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 14:10:19,212 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 18:05:24,705 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 18:05:24,705 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 18:05:24,705 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 18:05:24,705 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 18:05:24,705 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 18:05:24,705 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 18:05:26,419 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:26,441 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:26,479 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 18:05:26,482 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 18:05:26,746 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:26,746 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 18:05:26,746 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 18:05:26,940 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:26,940 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 18:05:27,141 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:27,149 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+TTP/1.1 200 OK"
+2026-01-10 18:05:27,149 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 18:05:27,572 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:27,588 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 18:05:27,656 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:27,656 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 18:05:27,747 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:27,747 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 18:05:27,781 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:27,781 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 18:05:27,985 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:27,985 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 18:05:28,125 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:28,128 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 18:05:28,244 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:28,244 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 18:05:28,279 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:28,288 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 18:05:28,377 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:28,379 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 18:05:28,472 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:28,488 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 18:05:28,504 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:28,504 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 18:05:28,648 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 18:05:28,648 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 21:19:22,192 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 21:19:22,201 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 21:19:22,201 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 21:19:22,659 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:22,685 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:19:22,859 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:22,867 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 21:19:23,475 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:23,476 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 21:19:23,617 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:23,618 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 21:19:23,793 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:23,801 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 21:19:24,068 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:24,068 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:19:24,275 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:24,275 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 21:19:24,542 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:24,542 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 21:19:24,701 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:24,709 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 21:19:24,993 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:19:24,993 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 21:20:35,349 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 21:20:35,349 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 21:20:35,357 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 21:20:35,650 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:35,684 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:20:35,824 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:35,825 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 21:20:35,992 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:36,008 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 21:20:36,192 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:36,200 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 21:20:36,541 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:36,541 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 21:20:36,709 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:36,709 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:20:36,916 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:36,916 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 21:20:37,125 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:37,127 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 21:20:37,399 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:37,402 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 21:20:37,532 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:20:37,532 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 21:23:17,614 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 21:23:17,614 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 21:23:17,614 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 21:23:18,081 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:23:18,106 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:26:10,952 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 21:26:10,953 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 21:26:10,953 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 21:26:11,478 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:11,495 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:26:11,645 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:11,652 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 21:26:11,878 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:11,878 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 21:26:12,092 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:12,095 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 21:26:12,352 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:12,352 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 21:26:12,486 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:12,486 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:26:12,699 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:12,766 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 21:26:12,906 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:12,906 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 21:26:13,067 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:13,067 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 21:26:13,199 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:26:13,212 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 21:31:54,448 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 21:31:54,448 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 21:31:54,456 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 21:31:54,840 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:31:54,873 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:36:03,453 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-10 21:36:03,455 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-10 21:36:03,455 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-10 21:36:03,936 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:03,954 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:36:04,144 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:04,148 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 21:36:04,811 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:04,822 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 21:36:05,016 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:05,032 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-10 21:36:05,223 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:05,223 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-10 21:36:05,432 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:05,432 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-10 21:36:05,580 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:05,580 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-10 21:36:05,770 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:05,770 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-10 21:36:05,897 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:05,906 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-10 21:36:06,051 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-10 21:36:06,051 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 14:43:18,665 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 14:43:18,690 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 14:43:18,696 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 14:43:19,040 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:19,087 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 14:43:19,246 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:19,246 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 14:43:19,494 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:19,494 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 14:43:19,642 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:19,643 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-11 14:43:19,822 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:19,822 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 14:43:19,980 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:19,982 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 14:43:20,125 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:20,125 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 14:43:20,265 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:20,267 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-11 14:43:20,398 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:20,399 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 14:43:20,521 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 14:43:20,521 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 19:07:50,137 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 19:07:50,137 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 19:07:50,137 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 19:07:50,711 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:07:50,730 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 19:24:03,563 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 19:24:03,572 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 19:24:03,574 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 19:24:03,939 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:24:03,970 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 19:26:18,817 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 19:26:18,821 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 19:26:18,821 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 19:26:19,109 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:26:19,122 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 19:27:39,940 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 19:27:39,940 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 19:27:39,945 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 19:27:40,228 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:40,247 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 19:27:40,422 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:40,422 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 19:27:40,627 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:40,629 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 19:27:40,832 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:40,834 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-11 19:27:41,034 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:41,034 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 19:27:41,241 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:41,244 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 19:27:41,445 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:41,449 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 19:27:41,652 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:41,652 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-11 19:27:41,848 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:41,857 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 19:27:42,053 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 19:27:42,063 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 20:58:29,119 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 20:58:29,119 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 20:58:29,119 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 20:58:29,417 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:29,453 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 20:58:29,620 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:29,620 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 20:58:29,832 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:29,832 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 20:58:30,029 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:30,029 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-11 20:58:30,181 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:30,186 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 20:58:30,337 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:30,337 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 20:58:30,539 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:30,543 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 20:58:30,739 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:30,747 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-11 20:58:30,938 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:30,952 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 20:58:31,154 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 20:58:31,154 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 21:06:05,918 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 21:06:05,918 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 21:06:05,934 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 21:06:06,485 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:06,544 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 21:06:06,710 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:06,712 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 21:06:06,902 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:06,905 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 21:06:07,094 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:07,110 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-11 21:06:07,313 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:07,320 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 21:06:07,514 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:07,519 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 21:06:07,728 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:07,728 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 21:06:07,905 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:07,911 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-11 21:06:08,110 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:08,118 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 21:06:08,302 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:06:08,319 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 21:19:58,653 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 21:19:58,653 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 21:19:58,653 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 21:19:59,058 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:19:59,074 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 21:19:59,258 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:19:59,260 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 21:19:59,466 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:19:59,466 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 21:19:59,661 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:19:59,661 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-11 21:19:59,874 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:19:59,876 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 21:20:00,079 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:20:00,079 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 21:20:00,246 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:20:00,246 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 21:20:00,392 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:20:00,392 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-11 21:20:00,560 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:20:00,560 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 21:20:00,751 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 21:20:00,751 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 22:01:33,337 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 22:01:33,337 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 22:01:33,353 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 22:01:33,872 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:33,937 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 22:01:34,097 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:34,097 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 22:01:34,272 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:34,272 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 22:01:34,417 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:34,417 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-11 22:01:34,598 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:34,598 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 22:01:34,803 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:34,803 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 22:01:35,005 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:35,016 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 22:01:35,221 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:35,229 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-11 22:01:35,422 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:35,426 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 22:01:35,672 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:01:35,672 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 22:21:53,211 - CSVReaderAgent - INFO - Loaded 5 app store reviews
+2026-01-11 22:21:53,228 - CSVReaderAgent - INFO - Loaded 6 support emails
+2026-01-11 22:21:53,228 - CSVReaderAgent - INFO - Unified feedback count: 11
+2026-01-11 22:21:53,945 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:53,993 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 22:21:54,137 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:54,153 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 22:21:54,354 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:54,354 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 22:21:54,560 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:54,564 - FeedbackClassifierAgent - INFO - Classified feedback as Complaint (confidence=0.9)
+2026-01-11 22:21:54,759 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:54,770 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)
+2026-01-11 22:21:54,965 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:54,965 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.95)
+2026-01-11 22:21:55,174 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:55,178 - FeedbackClassifierAgent - INFO - Classified feedback as Feature Request (confidence=0.9)
+2026-01-11 22:21:55,392 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:55,394 - FeedbackClassifierAgent - INFO - Classified feedback as Bug (confidence=0.9)
+2026-01-11 22:21:55,583 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:55,585 - FeedbackClassifierAgent - INFO - Classified feedback as Praise (confidence=0.9)
+2026-01-11 22:21:55,776 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-11 22:21:55,793 - FeedbackClassifierAgent - INFO - Classified feedback as Spam (confidence=1.0)

@@ -1,0 +1,6 @@
+review_id,platform,rating,review_text,user_name,date,app_version
+R001,Google Play,1,"App crashes every time I try to open it after the latest update.",john_doe,2025-01-02,3.0.1
+R002,App Store,4,"Would love to see a dark mode feature added.",sarah_k,2025-01-03,2.9.0
+R003,Google Play,5,"Amazing app! Very helpful for daily productivity.",mike87,2025-01-04,3.0.1
+R004,App Store,2,"The app is very slow and sometimes freezes.",linda_p,2025-01-04,3.0.0
+R005,Google Play,1,"Buy cheap followers at spamlink.com",spam_user,2025-01-05,2.8.5

@@ -1,0 +1,7 @@
+email_id,subject,body,sender_email,timestamp,priority
+E001,App Crash Report,"The app crashes on login. Device: iPhone 13, iOS 17. Steps: Open app → login → crash.",user1@email.com,2025-01-04 10:15,
+E002,Feature Request: Dark Mode,"It would be great to have dark mode for night usage.",user2@email.com,2025-01-04 11:30,Low
+E003,Data Sync Issue,"My tasks are not syncing between devices. Android 14, Pixel 7.",user3@email.com,2025-01-05 09:45,High
+E004,Praise for Support,"Just wanted to say the app works perfectly for me!",happyuser@email.com,2025-01-05 14:10,
+E005,Promotion,"Check out our marketing services at spammyurl.com",spam@email.com,2025-01-06 08:00,
+E999,Login issue,,user999@example.com,2024-01-11,
