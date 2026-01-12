@@ -41,7 +41,7 @@ ________________________________________
 ##🖥 Dashboard  
 A Streamlit dashboard provides:       
 1.	Setup tab: shows required setup
-2.	Data Tab : To process the feedback from different sources and displays table showing tickets created.  
+2.	Process Tab : To process the feedback from different sources and displays table showing tickets created.  
 3.	Logs Tab : Displays the app logs  
 4.	Data Tab : Displays the data that is being processed by mutiple agents.  
 5.	Metrics Tab : Shows metrics.  
