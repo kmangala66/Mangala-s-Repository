@@ -1,36 +1,62 @@
-The expected_classifications.csv file serves as ground truth for validating
-the accuracy of the feedback classification and ticket generation pipeline.
-It enables automated quality checks, performance metrics, and traceability
-from raw user feedback to final structured tickets.
+🤖 Agentic Feedback Analysis System
+📌 Problem Statement
+Organizations receive large volumes of unstructured user feedback from app reviews and emails. Manual triaging is inefficient and inconsistent.
+🎯 Objective
+To design an agentic AI system that automatically classifies feedback, analyzes actionable items, generates tickets, validates quality, and presents insights through a dashboard.
+________________________________________
+🧠 Solution Overview
+The system uses multiple specialized agents working in a pipeline to process feedback end-to-end, combining LLM intelligence with rule-based safeguards for reliability.
+________________________________________
+🏗 Architecture
+CSV Inputs
+ → Classifier Agent (LLM + Rules)
+ → Bug / Feature Agents
+ → Ticket Creator Agent
+ → Quality Critic Agent
+ → CSV Outputs & Metrics
+ → Streamlit Dashboard
+________________________________________
+🤝 Agents Used
+•	Classifier Agent – Categorizes feedback with confidence
+•	Bug Analysis Agent – Extracts severity and platform
+•	Feature Extractor Agent – Identifies feature and impact
+•	Ticket Creator Agent – Generates structured tickets
+•	Quality Critic Agent – Approves or rejects tickets
+________________________________________
+📊 Outputs
+Generated under data/output/:
+•	generated_tickets.csv
+•	processing_log.csv
+•	metrics.csv
+•	confusion_summary.csv
+Each ticket includes category, confidence, status, and analysis details.
+________________________________________
+📈 Evaluation
+•	Overall accuracy
+•	Per-category accuracy
+•	Confusion summary (expected vs predicted categories)
+________________________________________
+🖥 Dashboard
+A Streamlit dashboard provides:
+•	Executive KPIs
+•	Category & status charts
+•	Confidence analysis
+•	Bug & feature insights
+•	Quality critic decisions
+•	Filterable ticket table
+________________________________________
+⚙️ Tech Stack
+Python, Pandas, Streamlit, Groq LLM (LLaMA 3.1), LangChain, dotenv
+________________________________________
+🚀 How to Run
+pip install -r requirements.txt
+python main.py
+python -m streamlit run ui/dashboard.py
+________________________________________
+🎓 Capstone Highlights
+•	Agentic AI architecture
+•	Hybrid LLM + rule-based design
+•	End-to-end automation
+•	Explainable evaluation metrics
+•	Production-style separation of logic and UI
 
-Step 2A: CSV Reader Agent
-
-This agent is responsible for:
-
-Reading multiple CSV files
-
-Standardizing them
-
-Adding metadata for traceability
-
-Handling errors cleanly
-
-This directly maps to the “CSV Reader Agent” in the capstone.
-
-Step 2B: Feedback Classifier Agent
-🎯 Responsibility (from capstone)
-
-Categorizes feedback using NLP
-Categories:
-
-Bug
-
-Feature Request
-
-Praise
-
-Complaint
-
-Spam
-
-We will also generate a confidence score.
